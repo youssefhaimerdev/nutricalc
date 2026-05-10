@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://nutrical.app/</loc><lastmod>2025-01-01</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="en" href="https://nutrical.app/"/></url>
+  <url><loc>https://nutrical.app/tdee-calculator.html</loc><lastmod>2025-01-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="en" href="https://nutrical.app/tdee-calculator.html"/></url>
+  <url><loc>https://nutrical.app/macro-calculator.html</loc><lastmod>2025-01-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="en" href="https://nutrical.app/macro-calculator.html"/></url>
+  <url><loc>https://nutrical.app/bmi-calculator.html</loc><lastmod>2025-01-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="en" href="https://nutrical.app/bmi-calculator.html"/></url>
+  <url><loc>https://nutrical.app/calorie-deficit-calculator.html</loc><lastmod>2025-01-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="en" href="https://nutrical.app/calorie-deficit-calculator.html"/></url>
+  <url><loc>https://nutrical.app/water-intake-calculator.html</loc><lastmod>2025-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="en" href="https://nutrical.app/water-intake-calculator.html"/></url>
+  <url><loc>https://nutrical.app/about.html</loc><lastmod>2025-01-01</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://nutrical.app/contact.html</loc><lastmod>2025-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://nutrical.app/privacy-policy.html</loc><lastmod>2025-01-01</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+</urlset>

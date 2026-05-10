@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>TDEE Calculator — Find Your Total Daily Energy Expenditure Free</title>
+<meta name="description" content="Free TDEE calculator using Mifflin-St Jeor and Harris-Benedict formulas. Find your Total Daily Energy Expenditure and calorie needs by activity level. Instant results.">
+<meta name="keywords" content="TDEE calculator, total daily energy expenditure, calorie calculator, BMR calculator, how many calories do I need, maintenance calories">
+<link rel="canonical" href="https://nutrical.app/tdee-calculator.html">
+<meta property="og:title" content="TDEE Calculator — Find Your Total Daily Energy Expenditure Free"><meta property="og:description" content="Calculate your TDEE using Mifflin-St Jeor or Harris-Benedict. See calories by activity level. Free and instant."><meta property="og:url" content="https://nutrical.app/tdee-calculator.html"><meta property="og:type" content="website"><meta property="og:site_name" content="NutriCalc"><meta property="og:image" content="https://nutrical.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="TDEE Calculator — Free Total Daily Energy Expenditure"><meta name="twitter:description" content="Find out exactly how many calories your body burns daily. Free TDEE calculator with activity levels.">
+<link rel="alternate" hreflang="en" href="https://nutrical.app/tdee-calculator.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"NutriCalc TDEE Calculator","url":"https://nutrical.app/tdee-calculator.html","description":"Free TDEE calculator using Mifflin-St Jeor and Harris-Benedict formulas. Shows BMR and Total Daily Energy Expenditure by activity level.","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is TDEE?","acceptedAnswer":{"@type":"Answer","text":"TDEE (Total Daily Energy Expenditure) is the total number of calories your body burns in a day, including your basal metabolic rate plus calories burned through physical activity and digestion."}},{"@type":"Question","name":"What is a good TDEE?","acceptedAnswer":{"@type":"Answer","text":"The average TDEE is around 2,000 calories for women and 2,500 for men, but it varies significantly based on age, height, weight, and activity level. A 'good' TDEE is simply an accurate one for your body."}},{"@type":"Question","name":"What is the difference between BMR and TDEE?","acceptedAnswer":{"@type":"Answer","text":"BMR (Basal Metabolic Rate) is calories burned at complete rest — just to keep your organs functioning. TDEE includes BMR plus all activity. TDEE is always higher than BMR."}},{"@type":"Question","name":"Which TDEE formula is more accurate — Mifflin-St Jeor or Harris-Benedict?","acceptedAnswer":{"@type":"Answer","text":"Mifflin-St Jeor (1990) is generally considered more accurate for modern populations. Harris-Benedict (1919, revised 1984) tends to slightly overestimate. Most dietitians recommend Mifflin-St Jeor as the default."}},{"@type":"Question","name":"How do I use TDEE to lose weight?","acceptedAnswer":{"@type":"Answer","text":"To lose weight, eat fewer calories than your TDEE. A deficit of 500 kcal/day leads to roughly 0.5kg (1lb) of fat loss per week. Eating at your TDEE maintains current weight."}},{"@type":"Question","name":"Does TDEE change over time?","acceptedAnswer":{"@type":"Answer","text":"Yes. As you lose weight, your TDEE decreases because a lighter body requires fewer calories to function. Recalculate your TDEE every 4–6 weeks or after a significant weight change."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nutrical.app/"},{"@type":"ListItem","position":2,"name":"TDEE Calculator","item":"https://nutrical.app/tdee-calculator.html"}]}</script>
+</head>
+<body>
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-mark">🥗</span>NutriCalc</a>
+    <ul class="nav__links"><li><a href="tdee-calculator.html">TDEE</a></li><li><a href="macro-calculator.html">Macros</a></li><li><a href="bmi-calculator.html">BMI</a></li><li><a href="calorie-deficit-calculator.html">Deficit</a></li><li><a href="water-intake-calculator.html">Water</a></li></ul>
+    <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav__mobile" id="nav-mobile"><a href="index.html">🏠 Home</a><a href="tdee-calculator.html">🔥 TDEE</a><a href="macro-calculator.html">🥩 Macros</a><a href="bmi-calculator.html">📊 BMI</a><a href="calorie-deficit-calculator.html">⚡ Deficit</a><a href="water-intake-calculator.html">💧 Water</a></div>
+
+<div class="page-hero">
+  <div class="page-hero__inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="breadcrumb__sep">›</span><span>TDEE Calculator</span></nav>
+    <div class="page-hero__label">Free Tool</div>
+    <h1 class="page-hero__title">TDEE Calculator</h1>
+    <p class="page-hero__desc">Find your Total Daily Energy Expenditure using two leading formulas. See exactly how many calories your body needs each day.</p>
+  </div>
+</div>
+
+<main class="calc-page">
+  <div class="container">
+    <!-- ADSENSE UNIT: leaderboard — replace with AdSense code -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--leaderboard" aria-hidden="true">728 × 90 — Header Ad</div></div>
+
+    <div class="seo-intro">
+      <p>Your <strong>TDEE (Total Daily Energy Expenditure)</strong> is the cornerstone of any nutrition plan. It tells you exactly how many calories your body burns in a day — combining your resting metabolic rate with the energy used during physical activity, exercise, and digestion. Without knowing your <strong>TDEE</strong>, any calorie target is just a guess.</p>
+      <p>This free <strong>TDEE calculator</strong> supports both the <strong>Mifflin-St Jeor</strong> and <strong>Harris-Benedict</strong> formulas — the two most widely used equations for estimating caloric needs. Select your activity level to see your personalised TDEE, along with suggested calorie targets for cutting, maintaining, and bulking. Results update instantly as you change any input.</p>
+    </div>
+
+    <div class="calc-layout">
+      <div>
+        <div class="calc-card">
+          <div class="calc-card__hdr">
+            <div><h2>TDEE Calculator</h2><p>Fill in your details for an instant estimate</p></div>
+            <div class="unit-toggle" role="group" aria-label="Unit system">
+              <button class="unit-btn active" data-unit="metric">Metric</button>
+              <button class="unit-btn" data-unit="imperial">Imperial</button>
+            </div>
+          </div>
+          <div class="calc-card__body">
+            <!-- Gender -->
+            <div class="form-group">
+              <label>Biological Sex</label>
+              <div class="radio-group">
+                <div class="radio-pill"><input type="radio" name="tdee-gender" id="g-male" value="male" checked><label for="g-male">Male</label></div>
+                <div class="radio-pill"><input type="radio" name="tdee-gender" id="g-female" value="female"><label for="g-female">Female</label></div>
+              </div>
+            </div>
+            <!-- Formula -->
+            <div class="form-group">
+              <label>Formula</label>
+              <div class="radio-group">
+                <div class="radio-pill"><input type="radio" name="tdee-formula" id="f-mifflin" value="mifflin" checked><label for="f-mifflin">Mifflin-St Jeor (recommended)</label></div>
+                <div class="radio-pill"><input type="radio" name="tdee-formula" id="f-harris" value="harris"><label for="f-harris">Harris-Benedict</label></div>
+              </div>
+            </div>
+            <!-- Age / Weight / Height -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tdee-age">Age (years)</label>
+                <input type="number" id="tdee-age" value="30" min="15" max="100" step="1">
+              </div>
+              <div class="form-group">
+                <label for="tdee-weight">Weight (<span id="lbl-weight">kg</span>)</label>
+                <input type="number" id="tdee-weight" value="75" min="20" step="0.5">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="tdee-height">Height (<span id="lbl-height">cm</span>)</label>
+              <input type="number" id="tdee-height" value="175" min="100" step="1">
+            </div>
+            <!-- Activity -->
+            <div class="form-group">
+              <label>Activity Level</label>
+              <div class="activity-grid">
+                <div class="activity-card"><input type="radio" name="tdee-activity" id="act-sed" value="sedentary"><label for="act-sed"><span class="icon">🪑</span>Sedentary<br><span style="font-size:10px;opacity:.7">Desk job, no exercise</span></label></div>
+                <div class="activity-card"><input type="radio" name="tdee-activity" id="act-light" value="light"><label for="act-light"><span class="icon">🚶</span>Light<br><span style="font-size:10px;opacity:.7">1–3 days/week</span></label></div>
+                <div class="activity-card"><input type="radio" name="tdee-activity" id="act-mod" value="moderate" checked><label for="act-mod"><span class="icon">🏃</span>Moderate<br><span style="font-size:10px;opacity:.7">3–5 days/week</span></label></div>
+                <div class="activity-card"><input type="radio" name="tdee-activity" id="act-act" value="active"><label for="act-act"><span class="icon">🏋️</span>Active<br><span style="font-size:10px;opacity:.7">6–7 days/week</span></label></div>
+                <div class="activity-card"><input type="radio" name="tdee-activity" id="act-very" value="very_active"><label for="act-very"><span class="icon">⚡</span>Very Active<br><span style="font-size:10px;opacity:.7">Athlete / physical job</span></label></div>
+              </div>
+            </div>
+
+            <!-- Results -->
+            <div class="results" role="region" aria-live="polite" aria-label="TDEE results">
+              <div class="results__title">Your Results</div>
+              <div class="result-grid">
+                <div class="result-item"><div class="result-label">BMR (at rest)</div><div class="result-value" id="res-bmr">—</div></div>
+                <div class="result-item"><div class="result-label">TDEE (maintenance)</div><div class="result-value hl" id="res-tdee" style="font-size:28px">—</div></div>
+                <div class="r-divider"></div>
+                <div class="result-item"><div class="result-label">Cutting (–500)</div><div class="result-value" id="res-cut">—</div></div>
+                <div class="result-item"><div class="result-label">Lean Bulk (+300)</div><div class="result-value" id="res-bulk">—</div></div>
+              </div>
+              <!-- Breakdown table -->
+              <div style="margin-top:16px">
+                <div class="results__title">Calories by Activity Level</div>
+                <table style="width:100%;border-collapse:collapse" aria-label="TDEE by activity level">
+                  <tbody id="tdee-breakdown"></tbody>
+                </table>
+              </div>
+            </div>
+            <div class="disclaimer"><span class="disclaimer__icon">⚕️</span><p class="disclaimer__text"><strong>Medical Disclaimer:</strong> This calculator is for informational purposes only and does not constitute medical advice. Consult a healthcare professional before making dietary changes.</p></div>
+          </div>
+        </div>
+
+        <div class="cta-strip">
+          <h3>Now that you know your TDEE, find your macros.</h3>
+          <p>Your calorie goal is just the start — macro ratios determine body composition.</p>
+          <div class="cta-btns">
+            <a href="macro-calculator.html">🥩 Macro Calculator</a>
+            <a href="calorie-deficit-calculator.html">⚡ Calorie Deficit</a>
+            <a href="bmi-calculator.html">📊 BMI Calculator</a>
+            <a href="water-intake-calculator.html">💧 Water Intake</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="calc-sidebar">
+        <!-- ADSENSE UNIT: sidebar 300x600 — replace with AdSense code -->
+        <div class="ad-placeholder ad--sidebar" style="position:sticky;top:88px" aria-hidden="true">300 × 600 — Sidebar Ad</div>
+      </aside>
+    </div>
+
+    <!-- ADSENSE UNIT: in-content rectangle — replace with AdSense code -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--rect" aria-hidden="true">336 × 280 — In-Content Ad</div></div>
+
+    <section class="section--tight" aria-labelledby="faq-tdee">
+      <h2 id="faq-tdee" style="font-family:var(--font-head);font-size:24px;font-weight:700;margin-bottom:20px">TDEE Calculator FAQ</h2>
+      <div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">What is TDEE?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">TDEE stands for Total Daily Energy Expenditure — the total calories your body burns each day. It includes your BMR (calories burned at rest) plus energy used during physical activity, exercise, and the thermic effect of food.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">What is a good TDEE?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">The average TDEE is roughly 2,000 kcal/day for women and 2,500 kcal/day for men — but this varies widely. A 'good' TDEE simply means an accurate estimate for your body. Your TDEE is unique to your age, weight, height, and activity level.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">How is BMR different from TDEE?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">BMR (Basal Metabolic Rate) is the calories your body burns doing absolutely nothing — just keeping your heart beating, lungs breathing, and organs functioning. TDEE multiplies your BMR by an activity factor to account for your daily movement.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">Which formula should I use — Mifflin-St Jeor or Harris-Benedict?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Use Mifflin-St Jeor for most people — it was developed in 1990 and is more accurate for modern, sedentary populations. Harris-Benedict (revised 1984) tends to overestimate by 5% on average. Dietitians generally recommend Mifflin-St Jeor as the default.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">How do I use my TDEE to lose weight?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Eat fewer calories than your TDEE to create a calorie deficit. A deficit of 500 kcal/day produces roughly 0.5kg (1lb) of fat loss per week. Avoid deficits larger than 1,000 kcal/day without medical supervision.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">Does TDEE change as I lose weight?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Yes — as you lose weight, your body becomes lighter and burns fewer calories. Recalculate your TDEE every 4–6 weeks or after every 3–5kg of weight change to keep your calorie targets accurate.</div></div></div>
+      </div>
+    </section>
+
+    <!-- ADSENSE UNIT: after FAQ leaderboard — replace with AdSense code -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--leaderboard" aria-hidden="true">728 × 90 — Footer Ad</div></div>
+  </div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__inner">
+      <div class="footer__brand"><a href="index.html" class="footer__logo"><span style="background:var(--sage);border-radius:8px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:14px">🥗</span>NutriCalc</a><p>Free, science-backed nutrition calculators.</p></div>
+      <div class="footer__col"><h4>Calculators</h4><ul><li><a href="tdee-calculator.html">TDEE Calculator</a></li><li><a href="macro-calculator.html">Macro Calculator</a></li><li><a href="bmi-calculator.html">BMI Calculator</a></li><li><a href="calorie-deficit-calculator.html">Calorie Deficit</a></li><li><a href="water-intake-calculator.html">Water Intake</a></li></ul></div>
+      <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h4>Legal</h4><ul><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2025 NutriCalc. Not medical advice.</span><span><a href="privacy-policy.html">Privacy</a> · <a href="about.html">About</a></span></div>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+<script src="js/tdee.js" defer></script>
+</body></html>

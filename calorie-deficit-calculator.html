@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Calorie Deficit Calculator — How Long to Reach Your Goal Weight?</title>
+<meta name="description" content="Free calorie deficit calculator. Find out how long it takes to reach your goal weight at your chosen deficit. Includes a week-by-week weight loss projection chart.">
+<meta name="keywords" content="calorie deficit calculator, weight loss calculator, how long to lose weight, calorie deficit to lose weight, weight loss projection, how many calories to lose weight">
+<link rel="canonical" href="https://nutrical.app/calorie-deficit-calculator.html">
+<meta property="og:title" content="Calorie Deficit Calculator — Weight Loss Timeline & Projection"><meta property="og:description" content="See exactly how long it takes to reach your goal weight. Free calorie deficit calculator with week-by-week chart."><meta property="og:url" content="https://nutrical.app/calorie-deficit-calculator.html"><meta property="og:type" content="website"><meta property="og:site_name" content="NutriCalc"><meta property="og:image" content="https://nutrical.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calorie Deficit Calculator — Weight Loss Timeline"><meta name="twitter:description" content="How long until you hit your goal weight? Free calculator with projection chart.">
+<link rel="alternate" hreflang="en" href="https://nutrical.app/calorie-deficit-calculator.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"NutriCalc Calorie Deficit Calculator","url":"https://nutrical.app/calorie-deficit-calculator.html","description":"Free calorie deficit calculator. Shows how long it takes to reach goal weight with a week-by-week projection chart.","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many calories should I cut per day to lose weight?","acceptedAnswer":{"@type":"Answer","text":"A deficit of 500 kcal/day leads to about 0.5kg (1lb) of fat loss per week — a safe and sustainable rate. Deficits of 750–1000 kcal/day are possible for people with higher body fat but should be done under guidance. Avoid deficits above 1000 kcal/day without medical supervision."}},{"@type":"Question","name":"Is 1200 calories enough to lose weight?","acceptedAnswer":{"@type":"Answer","text":"1200 kcal/day is the recommended minimum for women (1500 for men) without medical supervision. Going below this risks nutrient deficiencies and muscle loss. For most people, 1200 calories creates an aggressive deficit — 500 kcal below a reasonable TDEE is more sustainable."}},{"@type":"Question","name":"How long does it take to lose 10kg?","acceptedAnswer":{"@type":"Answer","text":"At a 500 kcal/day deficit (losing ~0.5kg/week), losing 10kg takes approximately 20 weeks (5 months). At a 750 kcal/day deficit, it takes around 13 weeks. Individual results vary based on starting weight, activity, and metabolic adaptation."}},{"@type":"Question","name":"What happens if my calorie deficit is too large?","acceptedAnswer":{"@type":"Answer","text":"Very large deficits (1000+ kcal/day) can cause muscle loss, fatigue, hormonal disruption, gallstones, hair loss, and metabolic slowdown. The body adapts to extreme restriction by reducing its metabolic rate — making it harder to lose fat over time."}},{"@type":"Question","name":"Can I lose weight without counting calories?","acceptedAnswer":{"@type":"Answer","text":"Yes. Many people lose weight through intuitive eating, high-volume low-calorie foods, reducing ultra-processed foods, and increasing protein intake (which reduces hunger). However, tracking calories is the most reliable method for predictable results."}},{"@type":"Question","name":"Why has my weight loss stalled?","acceptedAnswer":{"@type":"Answer","text":"Weight loss plateaus happen because your lighter body burns fewer calories (lowering your TDEE), and because long-term restriction reduces metabolic rate. Recalculate your TDEE at your new weight, take a diet break if needed, and ensure you're tracking accurately."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nutrical.app/"},{"@type":"ListItem","position":2,"name":"Calorie Deficit Calculator","item":"https://nutrical.app/calorie-deficit-calculator.html"}]}</script>
+</head>
+<body>
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-mark">🥗</span>NutriCalc</a>
+    <ul class="nav__links"><li><a href="tdee-calculator.html">TDEE</a></li><li><a href="macro-calculator.html">Macros</a></li><li><a href="bmi-calculator.html">BMI</a></li><li><a href="calorie-deficit-calculator.html">Deficit</a></li><li><a href="water-intake-calculator.html">Water</a></li></ul>
+    <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav__mobile" id="nav-mobile"><a href="index.html">🏠 Home</a><a href="tdee-calculator.html">🔥 TDEE</a><a href="macro-calculator.html">🥩 Macros</a><a href="bmi-calculator.html">📊 BMI</a><a href="calorie-deficit-calculator.html">⚡ Deficit</a><a href="water-intake-calculator.html">💧 Water</a></div>
+
+<div class="page-hero">
+  <div class="page-hero__inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="breadcrumb__sep">›</span><span>Calorie Deficit Calculator</span></nav>
+    <div class="page-hero__label">Free Tool</div>
+    <h1 class="page-hero__title">Calorie Deficit Calculator</h1>
+    <p class="page-hero__desc">See exactly how long it takes to reach your goal weight — with a week-by-week projection chart and safe deficit guidance.</p>
+  </div>
+</div>
+
+<main class="calc-page">
+  <div class="container">
+    <div class="ad-wrap"><div class="ad-placeholder ad--leaderboard" aria-hidden="true">728 × 90 — Header Ad</div></div>
+
+    <div class="seo-intro">
+      <p>A <strong>calorie deficit calculator</strong> gives you a precise weight loss timeline based on your starting weight, goal weight, and chosen daily deficit. Fat loss follows a predictable mathematical relationship: a deficit of 7,700 calories (approximately 3,500 kcal per pound) results in roughly 1kg of fat loss. By combining this with your personal <strong>TDEE</strong>, this free calculator shows your exact daily calorie target and a week-by-week weight projection chart.</p>
+      <p>Use this <strong>calorie deficit calculator</strong> to find a safe, sustainable deficit — typically 300–600 kcal/day — that produces steady progress without muscle loss, fatigue, or metabolic adaptation. Adjust the deficit slider to see how different approaches affect your timeline. Results update in real time so you can find the approach that works best for your lifestyle.</p>
+    </div>
+
+    <div class="calc-layout">
+      <div>
+        <div class="calc-card">
+          <div class="calc-card__hdr">
+            <div><h2>Calorie Deficit Calculator</h2><p>Enter your details for a personalised timeline</p></div>
+            <div class="unit-toggle" role="group" aria-label="Unit system">
+              <button class="unit-btn active" data-unit="metric">Metric</button>
+              <button class="unit-btn" data-unit="imperial">Imperial</button>
+            </div>
+          </div>
+          <div class="calc-card__body">
+            <div class="form-group">
+              <label>Biological Sex</label>
+              <div class="radio-group">
+                <div class="radio-pill"><input type="radio" name="def-gender" id="dg-male" value="male"><label for="dg-male">Male</label></div>
+                <div class="radio-pill"><input type="radio" name="def-gender" id="dg-female" value="female" checked><label for="dg-female">Female</label></div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="def-current">Current Weight (<span id="lbl-def-current">kg</span>)</label><input type="number" id="def-current" value="80" min="30" step="0.5"></div>
+              <div class="form-group"><label for="def-goal">Goal Weight (<span id="lbl-def-goal">kg</span>)</label><input type="number" id="def-goal" value="70" min="30" step="0.5"></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="def-height">Height (<span id="lbl-def-height">cm</span>)</label><input type="number" id="def-height" value="165" min="100" step="1"></div>
+              <div class="form-group"><label for="def-age">Age</label><input type="number" id="def-age" value="30" min="15" max="100"></div>
+            </div>
+            <div class="form-group">
+              <label for="def-deficit">Daily Calorie Deficit: <strong id="def-deficit-display">500 kcal/day</strong></label>
+              <input type="range" id="def-deficit" min="100" max="1000" step="50" value="500">
+              <div class="range-labels"><span>100 (slow)</span><span>500 (recommended)</span><span>1000 (aggressive)</span></div>
+            </div>
+
+            <div class="results" role="region" aria-live="polite" aria-label="Deficit results">
+              <div class="results__title">Your Weight Loss Plan</div>
+              <div class="result-grid">
+                <div class="result-item"><div class="result-label">Timeline</div><div class="result-value hl" id="res-months" style="font-size:26px">—</div></div>
+                <div class="result-item"><div class="result-label">Weeks</div><div class="result-value" id="res-weeks">—</div></div>
+                <div class="result-item"><div class="result-label">Daily Calories</div><div class="result-value" id="res-daily-cals">—</div></div>
+                <div class="result-item"><div class="result-label">Weekly Loss Rate</div><div class="result-value" id="res-weekly-loss">—</div></div>
+              </div>
+            </div>
+            <div class="chart-wrap chart-wrap--line"><canvas id="deficit-chart" aria-label="Weight loss projection chart"></canvas></div>
+            <div class="disclaimer mt-16"><span class="disclaimer__icon">⚕️</span><p class="disclaimer__text"><strong>Medical Disclaimer:</strong> This calculator is for informational purposes only. Do not follow a deficit above 1000 kcal/day without medical supervision. Consult a healthcare professional before making dietary changes.</p></div>
+          </div>
+        </div>
+
+        <div class="cta-strip">
+          <h3>Now plan your macro split for the journey.</h3>
+          <div class="cta-btns">
+            <a href="macro-calculator.html">🥩 Macro Calculator</a>
+            <a href="tdee-calculator.html">🔥 TDEE Calculator</a>
+            <a href="bmi-calculator.html">📊 BMI Calculator</a>
+            <a href="water-intake-calculator.html">💧 Water Intake</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="calc-sidebar">
+        <div class="ad-placeholder ad--sidebar" style="position:sticky;top:88px" aria-hidden="true">300 × 600 — Sidebar Ad</div>
+      </aside>
+    </div>
+
+    <div class="ad-wrap"><div class="ad-placeholder ad--rect" aria-hidden="true">336 × 280 — In-Content Ad</div></div>
+
+    <section class="section--tight" aria-labelledby="faq-def">
+      <h2 id="faq-def" style="font-family:var(--font-head);font-size:24px;font-weight:700;margin-bottom:20px">Calorie Deficit FAQ</h2>
+      <div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">How many calories should I cut per day?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">A deficit of 300–500 kcal/day is considered safe and sustainable for most people, producing 0.3–0.5kg of fat loss per week. Deficits of 750–1000 kcal/day accelerate results but increase risk of muscle loss. Avoid deficits over 1000 kcal/day without medical supervision.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">Is 1200 calories enough to lose weight?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">1200 kcal is the minimum recommended without supervision for women (1500 for men). It's very aggressive for most people and risks muscle loss, nutrient deficiencies, and metabolic adaptation. A better approach is calculating your TDEE and eating 400–600 kcal below it.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">How long does it take to lose 10kg?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">At a 500 kcal/day deficit: approximately 20 weeks (5 months). At 750 kcal/day: around 13 weeks. Results vary based on starting weight, activity level, adherence, and metabolic adaptation. The calculator above gives a personalised estimate.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">What happens with too large a deficit?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Very aggressive deficits trigger muscle loss, fatigue, hormonal disruption, gallstones, and metabolic slowdown. The body responds to starvation by reducing metabolic rate — meaning you burn fewer calories and the deficit becomes less effective over time.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">Why has my weight loss stalled?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Plateaus happen because a lighter body needs fewer calories. Your TDEE decreases as you lose weight. Recalculate your TDEE at your current weight, check for tracking inaccuracies, and consider a 1–2 week diet break to reset metabolic adaptation.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">Can I lose weight without tracking calories?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Yes. Eating more protein, reducing ultra-processed foods, prioritising whole foods, and eating more slowly can naturally reduce intake without counting. However, tracking calories is the most reliable method for predictable, measurable progress.</div></div></div>
+      </div>
+    </section>
+
+    <div class="ad-wrap"><div class="ad-placeholder ad--leaderboard" aria-hidden="true">728 × 90 — Footer Ad</div></div>
+  </div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__inner">
+      <div class="footer__brand"><a href="index.html" class="footer__logo"><span style="background:var(--sage);border-radius:8px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:14px">🥗</span>NutriCalc</a><p>Free, science-backed nutrition calculators.</p></div>
+      <div class="footer__col"><h4>Calculators</h4><ul><li><a href="tdee-calculator.html">TDEE Calculator</a></li><li><a href="macro-calculator.html">Macro Calculator</a></li><li><a href="bmi-calculator.html">BMI Calculator</a></li><li><a href="calorie-deficit-calculator.html">Calorie Deficit</a></li><li><a href="water-intake-calculator.html">Water Intake</a></li></ul></div>
+      <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h4>Legal</h4><ul><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2025 NutriCalc. Not medical advice.</span><span><a href="privacy-policy.html">Privacy</a></span></div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/deficit.js" defer></script>
+</body></html>

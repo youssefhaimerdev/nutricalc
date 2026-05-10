@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /sw.js
+Disallow: /vercel.json
+Sitemap: https://nutrical.app/sitemap.xml

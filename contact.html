@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Contact NutriCalc — Questions & Feedback</title>
+<meta name="description" content="Contact the NutriCalc team with questions, feedback, or bug reports about our free nutrition calculators. We read every message.">
+<link rel="canonical" href="https://nutrical.app/contact.html">
+<meta property="og:title" content="Contact NutriCalc"><meta property="og:url" content="https://nutrical.app/contact.html"><meta property="og:type" content="website"><meta property="og:site_name" content="NutriCalc">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Contact NutriCalc">
+<link rel="alternate" hreflang="en" href="https://nutrical.app/contact.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nutrical.app/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://nutrical.app/contact.html"}]}</script>
+</head>
+<body>
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-mark">🥗</span>NutriCalc</a>
+    <ul class="nav__links"><li><a href="tdee-calculator.html">TDEE</a></li><li><a href="macro-calculator.html">Macros</a></li><li><a href="bmi-calculator.html">BMI</a></li><li><a href="calorie-deficit-calculator.html">Deficit</a></li><li><a href="water-intake-calculator.html">Water</a></li></ul>
+    <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav__mobile" id="nav-mobile"><a href="index.html">🏠 Home</a><a href="tdee-calculator.html">🔥 TDEE</a><a href="macro-calculator.html">🥩 Macros</a><a href="bmi-calculator.html">📊 BMI</a><a href="calorie-deficit-calculator.html">⚡ Deficit</a><a href="water-intake-calculator.html">💧 Water</a></div>
+
+<div class="page-hero">
+  <div class="page-hero__inner">
+    <nav class="breadcrumb"><a href="index.html">Home</a><span class="breadcrumb__sep">›</span><span>Contact</span></nav>
+    <div class="page-hero__label">Get in Touch</div>
+    <h1 class="page-hero__title">Contact Us</h1>
+    <p class="page-hero__desc">Questions, feedback, or bug reports — we read every message and reply within 1–2 business days.</p>
+  </div>
+</div>
+
+<main>
+  <div class="section"><div class="container--narrow">
+    <!-- Replace YOUR_FORM_ID with your Formspree form ID — sign up free at formspree.io -->
+    <form class="contact-card" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contact-form" novalidate aria-label="Contact form">
+      <div class="form-group"><label for="c-name">Your Name</label><input type="text" id="c-name" name="name" placeholder="Jane Smith" required autocomplete="name"></div>
+      <div class="form-group"><label for="c-email">Email Address</label><input type="email" id="c-email" name="email" placeholder="jane@example.com" required autocomplete="email"><div class="hint">We only use this to reply to your message.</div></div>
+      <div class="form-group">
+        <label for="c-subject">Subject</label>
+        <select id="c-subject" name="subject">
+          <option value="">Select a topic…</option>
+          <option value="feedback">General Feedback</option>
+          <option value="bug">Calculator Bug / Error</option>
+          <option value="feature">Feature Request</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="form-group"><label for="c-message">Message</label><textarea id="c-message" name="message" placeholder="Tell us what's on your mind…" required></textarea></div>
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true">
+      <input type="hidden" name="_subject" value="NutriCalc Contact Form">
+      <button type="submit" id="submit-btn" class="btn btn--green" style="width:100%;justify-content:center;padding:14px">Send Message →</button>
+      <div id="form-success" style="display:none;margin-top:14px;background:#D1FAE5;border:1px solid #6EE7B7;border-radius:8px;padding:12px 16px;color:#065F46;font-weight:600">✅ Message sent! We'll reply within 1–2 business days.</div>
+      <div id="form-error" style="display:none;margin-top:14px;background:#FEE2E2;border:1px solid #FCA5A5;border-radius:8px;padding:12px 16px;color:#991B1B;font-size:14px">⚠️ Something went wrong. Email us at <a href="mailto:hello@nutrical.app" style="color:#991B1B">hello@nutrical.app</a></div>
+    </form>
+    <div style="margin-top:24px;padding:18px;background:var(--bg-subtle);border-radius:var(--radius);text-align:center">
+      <p style="font-size:14px;color:var(--text-2)">Prefer email? <a href="mailto:hello@nutrical.app" style="font-weight:600">hello@nutrical.app</a></p>
+    </div>
+  </div></div>
+</main>
+
+<footer class="footer" role="contentinfo"><div class="container"><div class="footer__inner"><div class="footer__brand"><a href="index.html" class="footer__logo"><span style="background:var(--sage);border-radius:8px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:14px">🥗</span>NutriCalc</a><p>Free science-backed nutrition calculators.</p></div><div class="footer__col"><h4>Calculators</h4><ul><li><a href="tdee-calculator.html">TDEE</a></li><li><a href="macro-calculator.html">Macros</a></li><li><a href="bmi-calculator.html">BMI</a></li><li><a href="calorie-deficit-calculator.html">Deficit</a></li><li><a href="water-intake-calculator.html">Water</a></li></ul></div><div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer__col"><h4>Legal</h4><ul><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div></div><div class="footer__bottom"><span>© 2025 NutriCalc. Not medical advice.</span><span><a href="privacy-policy.html">Privacy</a></span></div></div></footer>
+
+<script src="js/main.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var form = document.getElementById('contact-form');
+  var btn  = document.getElementById('submit-btn');
+  var ok   = document.getElementById('form-success');
+  var err  = document.getElementById('form-error');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    btn.textContent = 'Sending…'; btn.disabled = true;
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      .then(function (r) { if (r.ok) { ok.style.display = 'block'; form.reset(); } else { err.style.display = 'block'; } })
+      .catch(function () { err.style.display = 'block'; })
+      .finally(function () { btn.textContent = 'Send Message →'; btn.disabled = false; });
+  });
+});
+</script>
+</body></html>
